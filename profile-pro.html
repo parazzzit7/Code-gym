@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — Профиль PRO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="profile-page">
+      <section class="profile">
+        <div class="container profile__container">
+          <div class="profile__main">
+            <h1 class="profile__page-title">Профиль</h1>
+
+            <div class="profile__top">
+              <div class="profile__avatar-box profile__avatar-box--pro">
+                <div class="profile__avatar-placeholder">🖼</div>
+                <span class="profile__pro-badge">PRO</span>
+              </div>
+
+              <div class="profile__info">
+                <div class="profile-field">
+                  <label class="profile-field__label">Фамилия и имя</label>
+                  <input class="profile-field__input" type="text" placeholder="Введите вашу фамилию и имя" />
+                </div>
+
+                <div class="profile-field">
+                  <label class="profile-field__label">Почта</label>
+                  <input class="profile-field__input" type="email" placeholder="example@mail.com" />
+                </div>
+
+                <div class="profile-social">
+                  <span class="profile-social__label">Telegram:</span>
+                  <span class="profile-social__tag">@username</span>
+                </div>
+              </div>
+            </div>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">Подписка</h2>
+
+              <div class="subscription-card subscription-card--active">
+                <div>
+                  <p class="subscription-card__status">PRO</p>
+                  <p class="subscription-card__text">Активна до 21.06.2025</p>
+                </div>
+
+                <span class="subscription-card__active-badge">Активна</span>
+              </div>
+            </section>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">lvl- уровень</h2>
+
+              <div class="level-card">
+                <p class="level-card__text">Текущий уровень: 1</p>
+                <p class="level-card__subtext">Решайте задачи и повышайте свой уровень!</p>
+
+                <div class="level-card__progress">
+                  <div class="level-card__progress-fill"></div>
+                </div>
+
+                <div class="level-card__meta">5/10 задач до следующего уровня</div>
+              </div>
+            </section>
+
+            <div class="profile__row profile__row--double">
+              <section class="profile-block">
+                <h2 class="profile-block__title">Грейд</h2>
+                <select class="profile-select">
+                  <option>Junior</option>
+                  <option>Middle</option>
+                  <option>Senior</option>
+                </select>
+              </section>
+
+              <section class="profile-block">
+                <h2 class="profile-block__title">Специализация</h2>
+                <select class="profile-select">
+                  <option>Backend-разработчик</option>
+                  <option>Frontend-разработчик</option>
+                  <option>Fullstack-разработчик</option>
+                </select>
+              </section>
+            </div>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">Навыки</h2>
+
+              <div class="skills-grid">
+                <div class="skill-item">
+                  <div class="skill-item__head">
+                    <span>Python</span>
+                    <span>80%</span>
+                  </div>
+                  <div class="skill-item__bar">
+                    <div class="skill-item__fill" style="width: 80%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item__head">
+                    <span>Next.js</span>
+                    <span>65%</span>
+                  </div>
+                  <div class="skill-item__bar">
+                    <div class="skill-item__fill" style="width: 65%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item__head">
+                    <span>TypeScript</span>
+                    <span>30%</span>
+                  </div>
+                  <div class="skill-item__bar">
+                    <div class="skill-item__fill" style="width: 30%"></div>
+                  </div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="skill-item__head">
+                    <span>JavaScript</span>
+                    <span>15%</span>
+                  </div>
+                  <div class="skill-item__bar">
+                    <div class="skill-item__fill" style="width: 15%"></div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">О себе</h2>
+              <textarea class="profile-about" placeholder="Расскажите о себе..."></textarea>
+            </section>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">Статистика</h2>
+
+              <div class="stats-grid">
+                <div class="stat-card">
+                  <div class="stat-card__label">Решенных задач</div>
+                  <div class="stat-card__value">15</div>
+                </div>
+
+                <div class="stat-card">
+                  <div class="stat-card__label">Собеседований</div>
+                  <div class="stat-card__value">4</div>
+                </div>
+
+                <div class="stat-card">
+                  <div class="stat-card__label">Дней подряд</div>
+                  <div class="stat-card__value">30</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="profile-block">
+              <h2 class="profile-block__title">Личные ссылки</h2>
+
+              <div class="links-list">
+                <div class="link-row">
+                  <input class="link-row__input" type="text" value="varhalameyko.ru" />
+                  <button class="link-row__remove" type="button">×</button>
+                </div>
+
+                <div class="link-row">
+                  <input class="link-row__input" type="text" value="my-portfolio.com" />
+                  <button class="link-row__remove" type="button">×</button>
+                </div>
+
+                <button class="links-list__add" type="button">+ Добавить сайт</button>
+              </div>
+            </section>
+
+            <div class="profile__save-wrap">
+              <button class="profile__save-button" type="button">Сохранить</button>
+            </div>
+          </div>
+
+          <aside class="profile__aside">
+            <div class="profile-help">
+              <h3 class="profile-help__title">Подсказки</h3>
+
+              <div class="profile-help__section">
+                <h4 class="profile-help__subtitle">Рекомендации по профилю</h4>
+                <ul class="profile-help__list">
+                  <li>Заполните все поля профиля, чтобы получить максимальную пользу от платформы</li>
+                  <li>Укажите реальные навыки для получения персонализированных рекомендаций</li>
+                </ul>
+              </div>
+
+              <div class="profile-help__section">
+                <h4 class="profile-help__subtitle">Повышение уровня</h4>
+                <p class="profile-help__text">
+                  Чтобы повысить уровень, вам необходимо решать задачи. За каждую решенную задачу вы получаете баллы:
+                </p>
+
+                <div class="profile-help__scores">
+                  <div><span>Простые задачи:</span><strong>1 балл</strong></div>
+                  <div><span>Средние задачи:</span><strong>3 балла</strong></div>
+                  <div><span>Сложные задачи:</span><strong>5 баллов</strong></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="./index.html" class="footer__logo">CODE GYM</a>
+            <p class="footer__description">
+              Платформа для подготовки разработчиков к техническим собеседованиям и улучшения алгоритмических навыков.
+            </p>
+          </div>
+
+          <div class="footer__menu">
+            <h3 class="footer__title">Основное</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="./tasks.html" class="footer__link">Задачи</a>
+              </li>
+              <li class="footer__item">
+                <a href="#" class="footer__link">Вопросы с собеседований</a>
+              </li>
+              <li class="footer__item">
+                <a href="./daily-coding.html" class="footer__link">Daily Coding</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <p class="footer__copyright">©2025 CODE GYM. Все права защищены.</p>
+
+          <div class="footer__documents">
+            <a href="#" class="footer__document-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__document-link">Пользовательское соглашение</a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__support-text">Есть вопросы или предложения? Мы всегда готовы помочь!</p>
+          <a href="#" class="button button--support">Обратиться в поддержку</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

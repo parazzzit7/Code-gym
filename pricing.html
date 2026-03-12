@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — Тарифы</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="pricing-page">
+      <section class="pricing">
+        <div class="container pricing__container">
+          <div class="pricing__intro">
+            <h1 class="pricing__title">Выберите подходящий план</h1>
+            <p class="pricing__subtitle">Начните с бесплатного плана или получите полный доступ ко всем функциям</p>
+
+            <div class="pricing__switch">
+              <button class="pricing__switch-btn pricing__switch-btn--active" type="button">Месячный</button>
+              <button class="pricing__switch-btn" type="button">Годовой</button>
+            </div>
+
+            <div class="pricing__saving">Сэкономьте 25% при годовой подписке</div>
+          </div>
+
+          <div class="pricing__cards">
+            <article class="pricing-card">
+              <h2 class="pricing-card__title">Базовый</h2>
+              <p class="pricing-card__text">Изучайте основы и практикуйтесь с доступом к базовым материалам</p>
+
+              <div class="pricing-card__price">Бесплатно</div>
+              <div class="pricing-card__note">Карта не требуется</div>
+
+              <button class="pricing-card__button" type="button">Начать бесплатно</button>
+
+              <div class="pricing-card__divider"></div>
+
+              <div class="pricing-card__features-title">Включено в бесплатный план:</div>
+
+              <ul class="pricing-card__features">
+                <li>✓ База знаний по вопросам</li>
+                <li>✓ База знаний по задачам</li>
+                <li>✓ Глобальный поиск по вопросам</li>
+                <li>✓ Базовый разбор задачи</li>
+              </ul>
+            </article>
+
+            <article class="pricing-card">
+              <h2 class="pricing-card__title">Профессиональный</h2>
+              <p class="pricing-card__text">Разблокируйте полный потенциал с расширенными инструментами</p>
+
+              <div class="pricing-card__price">1190 ₽</div>
+              <div class="pricing-card__note">В месяц или 10710 в год (экономия 25%)</div>
+
+              <button class="pricing-card__button" type="button">Начать бесплатно</button>
+
+              <div class="pricing-card__divider"></div>
+
+              <div class="pricing-card__features-title">Все из базового плана, плюс:</div>
+
+              <ul class="pricing-card__features pricing-card__features--pro">
+                <li>★ Фильтры задач и теории по компаниям</li>
+                <li>★ Продвинутый разбор задачи</li>
+                <li>★ Просмотр решений задач без их предварительного выполнения</li>
+                <li>★ Задачи и вопросы по компаниям</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="./index.html" class="footer__logo">CODE GYM</a>
+            <p class="footer__description">
+              Платформа для подготовки разработчиков к техническим собеседованиям и улучшения алгоритмических навыков.
+            </p>
+          </div>
+
+          <div class="footer__menu">
+            <h3 class="footer__title">Основное</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="./tasks.html" class="footer__link">Задачи</a>
+              </li>
+              <li class="footer__item">
+                <a href="#" class="footer__link">Вопросы с собеседований</a>
+              </li>
+              <li class="footer__item">
+                <a href="./daily-coding.html" class="footer__link">Daily Coding</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <p class="footer__copyright">©2025 CODE GYM. Все права защищены.</p>
+
+          <div class="footer__documents">
+            <a href="#" class="footer__document-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__document-link">Пользовательское соглашение</a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__support-text">Есть вопросы или предложения? Мы всегда готовы помочь!</p>
+          <a href="#" class="button button--support">Обратиться в поддержку</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

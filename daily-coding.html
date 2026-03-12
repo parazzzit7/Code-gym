@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — Daily Coding</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="daily-page">
+      <section class="daily">
+        <div class="container">
+          <div class="daily__intro">
+            <h1 class="daily__title">Daily Coding</h1>
+            <p class="daily__text">
+              Ежедневные задачи от ведущих компаний помогут вам улучшить навыки программирования и подготовиться к
+              реальным собеседованиям. Каждый день — новый набор из 10 задач разной сложности.
+            </p>
+            <div class="daily__timer">◷ Обновится через: <span id="dailyTimer">00:00:00</span></div>
+          </div>
+
+          <article class="daily-task">
+            <div class="daily-task__header">
+              <div class="daily-task__title-row">
+                <div class="daily-task__number">1</div>
+                <h2 class="daily-task__title">Упрощенный путь</h2>
+                <span class="daily-task__badge">Легкая</span>
+              </div>
+
+              <button class="daily-task__bookmark" type="button">🔖</button>
+            </div>
+
+            <p class="daily-task__description">
+              Реализовать функцию <b>shortenPath(path)</b>, которая упрощает абсолютный Unix-путь и возвращает его
+              каноническое представление, обрабатывая <code>.</code>, <code>..</code> и множественные <code>/</code>.
+            </p>
+
+            <div class="daily-task__workspace">
+              <div class="daily-task__actions">
+                <button class="button button--run" type="button">▶ Запустить</button>
+                <button class="button button--submit" type="button">Отправить</button>
+              </div>
+
+              <div class="daily-editor">
+                <div class="daily-editor__lines">
+                  <span>1</span>
+                  <span>2</span>
+                  <span>3</span>
+                  <span>4</span>
+                  <span>5</span>
+                  <span>6</span>
+                  <span>7</span>
+                  <span>8</span>
+                  <span>9</span>
+                  <span>10</span>
+                  <span>11</span>
+                  <span>12</span>
+                  <span>13</span>
+                  <span>14</span>
+                  <span>15</span>
+                </div>
+
+                <textarea class="daily-editor__textarea" spellcheck="false">
+class Solution:
+
+    def missing_number(self, nums: list[int]) -> int:
+        # Напишите здесь свой код</textarea
+                >
+              </div>
+
+              <div class="daily-task__console">Консоль</div>
+            </div>
+          </article>
+
+          <article class="daily-task">
+            <div class="daily-task__header">
+              <div class="daily-task__title-row">
+                <div class="daily-task__number">2</div>
+                <h2 class="daily-task__title">Упрощенный путь</h2>
+                <span class="daily-task__badge">Легкая</span>
+              </div>
+
+              <button class="daily-task__bookmark" type="button">🔖</button>
+            </div>
+
+            <p class="daily-task__description">
+              Реализовать функцию <b>shortenPath(path)</b>, которая упрощает абсолютный Unix-путь и возвращает его
+              каноническое представление, обрабатывая <code>.</code>, <code>..</code> и множественные <code>/</code>.
+            </p>
+
+            <div class="daily-task__workspace">
+              <div class="daily-task__actions">
+                <button class="button button--run" type="button">▶ Запустить</button>
+                <button class="button button--submit" type="button">Отправить</button>
+              </div>
+
+              <div class="daily-editor">
+                <div class="daily-editor__lines">
+                  <span>1</span>
+                  <span>2</span>
+                  <span>3</span>
+                  <span>4</span>
+                  <span>5</span>
+                  <span>6</span>
+                  <span>7</span>
+                  <span>8</span>
+                  <span>9</span>
+                  <span>10</span>
+                  <span>11</span>
+                  <span>12</span>
+                  <span>13</span>
+                  <span>14</span>
+                  <span>15</span>
+                </div>
+
+                <textarea class="daily-editor__textarea" spellcheck="false">
+class Solution:
+
+    def missing_number(self, nums: list[int]) -> int:
+        # Напишите здесь свой код</textarea
+                >
+              </div>
+
+              <div class="daily-task__console">Консоль</div>
+            </div>
+          </article>
+
+          <div class="daily__finish-wrap">
+            <button class="daily__finish" type="button">Завершить</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      function startDailyTimer() {
+        const timer = document.getElementById('dailyTimer')
+
+        function updateTimer() {
+          const now = new Date()
+
+          const tomorrow = new Date()
+          tomorrow.setHours(24, 0, 0, 0)
+
+          const diff = tomorrow - now
+
+          const hours = Math.floor(diff / 1000 / 60 / 60)
+          const minutes = Math.floor((diff / 1000 / 60) % 60)
+          const seconds = Math.floor((diff / 1000) % 60)
+
+          timer.textContent =
+            String(hours).padStart(2, '0') +
+            ':' +
+            String(minutes).padStart(2, '0') +
+            ':' +
+            String(seconds).padStart(2, '0')
+        }
+
+        updateTimer()
+
+        setInterval(updateTimer, 1000)
+      }
+
+      startDailyTimer()
+    </script>
+  </body>
+</html>

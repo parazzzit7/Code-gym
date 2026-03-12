@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — 404</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="error-page">
+      <section class="error404">
+        <div class="container error404__container">
+          <div class="error404__content">
+            <h1 class="error404__code">404</h1>
+
+            <p class="error404__text">Страница не найдена, но найдена ошибка в коде!</p>
+
+            <div class="error404__codebox">
+              <div class="error404__lines">
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+                <span>7</span>
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+              </div>
+
+              <pre class="error404__snippet">
+function findPage(url) {
+  const pages = ['home', 'tasks', 'profile', 'leaderboard'];
+  let pageFound = false;
+  // Ищем страницу в массиве
+  for (let i = 0; i &lt;= pages.length; i++) {
+    if (pages[i] === url) {
+    }
+  }
+  return pageFound;
+}</pre
+              >
+            </div>
+
+            <div class="error404__question">Какая ошибка в коде?</div>
+
+            <div class="error404__answers">
+              <button class="error404__answer" type="button">Нужен break после pageFound = true</button>
+
+              <button class="error404__answer" type="button">i = 1 вместо i = 0</button>
+
+              <button class="error404__answer" type="button">i &lt; pages.length вместо i &lt;= pages.length</button>
+            </div>
+
+            <a href="./index.html" class="error404__home-button"> ⌂ На главную </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

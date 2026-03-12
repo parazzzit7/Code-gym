@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — Упрощенный путь</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="task-page">
+      <section class="task">
+        <div class="container">
+          <div class="task__header">
+            <div class="task__title-row">
+              <h1 class="task__title">Упрощенный путь</h1>
+              <span class="task__status">Не решалась</span>
+            </div>
+
+            <div class="task__meta">
+              <span class="task__difficulty">● Легкая</span>
+              <span class="task__company">Т-Банк</span>
+              <span class="task__language">TS 🐍</span>
+              <span class="task__success">58,7% успешных решений</span>
+            </div>
+
+            <p class="task__description">
+              Реализовать функцию <b>shortenPath(path)</b>, которая упрощает абсолютный Unix-путь и возвращает его
+              каноническое представление, обрабатывая <code>.</code>, <code>..</code> и множественные <code>/</code>.
+            </p>
+          </div>
+
+          <section class="task__workspace" aria-label="Рабочее поле задачи">
+            <div class="task__workspace-top">
+              <div class="task__tabs" role="tablist" aria-label="Вкладки задачи">
+                <button class="task__tab task__tab--active" type="button" data-tab="editor">Редактор кода</button>
+                <button class="task__tab" type="button" data-tab="solutions">Решения</button>
+                <button class="task__tab" type="button" data-tab="company">Задачи этой компании</button>
+              </div>
+
+              <div class="task__actions" id="editor-actions">
+                <button class="button button--run" type="button">▶ Запустить</button>
+                <button class="button button--submit" type="button">Отправить</button>
+              </div>
+            </div>
+
+            <div class="task-panel task-panel--active" data-panel="editor">
+              <div class="task__editor">
+                <textarea
+                  id="user-code"
+                  class="code-editor"
+                  spellcheck="false"
+                  aria-label="Редактор кода"
+                  placeholder="Напишите здесь свой код">
+function shortenPath(path) {
+  const parts = path.split('/');
+  const stack = [];
+
+  for (const part of parts) {
+    if (part === '' || part === '.') continue;
+    if (part === '..') {
+      if (stack.length > 0) stack.pop();
+    } else {
+      stack.push(part);
+    }
+  }
+
+  return '/' + stack.join('/');
+}
+
+console.log(shortenPath('/foo/../test/../test/../foo//bar/./baz'))
+// → "/foo/bar/baz"</textarea
+                >
+              </div>
+
+              <div class="task__bottom">
+                <div class="task__bottom-tabs" role="tablist" aria-label="Нижние вкладки">
+                  <button class="task__tab task__tab--active" type="button">Результат выполнения</button>
+                  <button class="task__tab" type="button">Тест кейсы</button>
+                </div>
+
+                <div class="task__analysis">Разбор задачи</div>
+              </div>
+            </div>
+
+            <div class="task-panel" data-panel="solutions">
+              <div class="solutions-frame">
+                <div class="solution-card">
+                  <h3 class="solution-card__title">Ваше решение</h3>
+
+                  <div class="solution-codebox">
+                    <div class="solution-codebox__lines" id="user-solution-lines"></div>
+                    <pre id="user-solution-preview" class="solution-codebox__code"></pre>
+                  </div>
+                </div>
+
+                <div class="solution-card">
+                  <div class="solution-card__author">
+                    <span class="solution-card__avatar">АБ</span>
+                    <span class="solution-card__name">Абалдед Бабуллингус</span>
+                  </div>
+
+                  <div class="solution-codebox">
+                    <div class="solution-codebox__lines" id="example-solution-lines"></div>
+                    <pre id="example-solution-code" class="solution-codebox__code">
+function shortenPath(path) {
+  const parts = path.split('/');
+  const stack = [];
+
+  for (const part of parts) {
+    if (part === '' || part === '.') continue;
+    if (part === '..') {
+      if (stack.length > 0) stack.pop();
+    } else {
+      stack.push(part);
+    }
+  }
+
+  return '/' + stack.join('/');
+}
+
+console.log(shortenPath('/foo/../test/../test/../foo//bar/./baz'))
+// → "/foo/bar/baz"</pre
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="task-panel" data-panel="company">
+              <div class="company-placeholder">Здесь будут задачи этой компании.</div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="./index.html" class="footer__logo">CODE GYM</a>
+            <p class="footer__description">
+              Платформа для подготовки разработчиков к техническим собеседованиям и улучшения алгоритмических навыков.
+            </p>
+          </div>
+
+          <div class="footer__menu">
+            <h3 class="footer__title">Основное</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="./tasks.html" class="footer__link">Задачи</a>
+              </li>
+              <li class="footer__item">
+                <a href="#" class="footer__link">Вопросы с собеседований</a>
+              </li>
+              <li class="footer__item">
+                <a href="./daily-coding.html" class="footer__link">Daily Coding</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <p class="footer__copyright">©2025 CODE GYM. Все права защищены.</p>
+
+          <div class="footer__documents">
+            <a href="#" class="footer__document-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__document-link">Пользовательское соглашение</a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__support-text">Есть вопросы или предложения? Мы всегда готовы помочь!</p>
+          <a href="#" class="button button--support">Обратиться в поддержку</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const tabs = document.querySelectorAll('.task__tab[data-tab]')
+      const panels = document.querySelectorAll('.task-panel')
+      const editorActions = document.getElementById('editor-actions')
+
+      const userCode = document.getElementById('user-code')
+      const userPreview = document.getElementById('user-solution-preview')
+
+      const userSolutionLines = document.getElementById('user-solution-lines')
+      const exampleSolutionLines = document.getElementById('example-solution-lines')
+      const exampleSolutionCode = document.getElementById('example-solution-code')
+
+      function getLineCount(text) {
+        return Math.max(1, text.split('\n').length)
+      }
+
+      function renderLineNumbers(container, count) {
+        container.innerHTML = ''
+        for (let i = 1; i <= count; i++) {
+          const line = document.createElement('span')
+          line.textContent = i
+          container.appendChild(line)
+        }
+      }
+
+      function syncUserCode() {
+        const value = userCode.value || 'Пока здесь пусто.'
+        userPreview.textContent = value
+        renderLineNumbers(userSolutionLines, getLineCount(value))
+      }
+
+      function syncExampleLines() {
+        const value = exampleSolutionCode.textContent || ''
+        renderLineNumbers(exampleSolutionLines, getLineCount(value))
+      }
+
+      function syncScroll(codeElement, linesElement) {
+        linesElement.scrollTop = codeElement.scrollTop
+      }
+
+      function activateTab(targetTab) {
+        tabs.forEach(tab => {
+          tab.classList.toggle('task__tab--active', tab.dataset.tab === targetTab)
+        })
+
+        panels.forEach(panel => {
+          panel.classList.toggle('task-panel--active', panel.dataset.panel === targetTab)
+        })
+
+        editorActions.style.display = targetTab === 'editor' ? 'flex' : 'none'
+
+        if (targetTab === 'solutions') {
+          syncUserCode()
+          syncExampleLines()
+        }
+      }
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          activateTab(tab.dataset.tab)
+        })
+      })
+
+      userCode.addEventListener('input', syncUserCode)
+
+      userPreview.addEventListener('scroll', () => {
+        syncScroll(userPreview, userSolutionLines)
+      })
+
+      exampleSolutionCode.addEventListener('scroll', () => {
+        syncScroll(exampleSolutionCode, exampleSolutionLines)
+      })
+
+      syncUserCode()
+      syncExampleLines()
+      activateTab('editor')
+    </script>
+  </body>
+</html>

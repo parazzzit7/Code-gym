@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CODE GYM — Задачи</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="./index.html" class="logo">CODE GYM</a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./tasks.html" class="nav__link">Задачи</a>
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Вопросы с собеседований</a>
+            </li>
+            <li class="nav__item">
+              <a href="./daily-coding.html" class="nav__link">Daily Coding</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="./login.html" class="button button--outline">Вход</a>
+          <a href="#" class="button button--primary">Регистрация</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="tasks-page">
+      <section class="tasks">
+        <div class="container">
+          <div class="tasks__filters">
+            <div class="tasks-tabs">
+              <button class="tasks-tabs__item tasks-tabs__item--active" type="button">Все задачи</button>
+              <button class="tasks-tabs__item" type="button">Решенные</button>
+              <button class="tasks-tabs__item" type="button">Нерешенные</button>
+              <button class="tasks-tabs__item" type="button">Закладки</button>
+            </div>
+
+            <div class="tasks__filters-row">
+              <div class="search-field">
+                <span class="search-field__icon">⌕</span>
+                <input type="text" placeholder="Поиск по названию задачи" />
+                <span class="search-field__clear">×</span>
+              </div>
+
+              <div class="filter-dropdown">
+                <button class="select-field filter-toggle" type="button" data-filter="difficulty">
+                  <span>Уровень сложности</span>
+                  <span class="filter-toggle__arrow">⌃</span>
+                </button>
+
+                <div class="filter-popup filter-popup--difficulty" data-popup="difficulty">
+                  <div class="filter-popup__head">
+                    <span>Выбор сложности</span>
+                    <button type="button" class="filter-popup__clear">Сбросить</button>
+                  </div>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>Легкие (10)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>Средние (5)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>Сложные (3)</span>
+                  </label>
+
+                  <button type="button" class="filter-popup__apply">Применить</button>
+                </div>
+              </div>
+
+              <div class="filter-dropdown">
+                <button class="select-field filter-toggle" type="button" data-filter="language">
+                  <span>Языки программирования</span>
+                  <span class="filter-toggle__arrow">⌃</span>
+                </button>
+
+                <div class="filter-popup filter-popup--language" data-popup="language">
+                  <div class="filter-popup__head">
+                    <span>Выбор языка</span>
+                    <div class="filter-popup__head-actions">
+                      <button type="button" class="filter-popup__link">Все</button>
+                      <button type="button" class="filter-popup__link">Сбросить</button>
+                    </div>
+                  </div>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>JavaScript (10)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>TypeScript (20)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>Java (23)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>C++ (9)</span>
+                  </label>
+
+                  <label class="filter-option">
+                    <input type="checkbox" />
+                    <span>Python (12)</span>
+                  </label>
+
+                  <button type="button" class="filter-popup__apply">Применить</button>
+                </div>
+              </div>
+
+              <button class="button button--outline tasks__reset" type="button">Сбросить фильтры</button>
+            </div>
+
+            <div class="tasks__company-title">Компании</div>
+
+            <div class="tasks__filters-row tasks__filters-row--company">
+              <div class="search-field">
+                <span class="search-field__icon">⌕</span>
+                <input type="text" placeholder="Поиск по названию компании" />
+                <span class="search-field__clear">×</span>
+              </div>
+
+              <button class="checkbox-button" type="button">
+                <span class="checkbox-button__box"></span>
+                Выбрать все
+              </button>
+            </div>
+
+            <div class="tasks__selected-title">Выбрано:</div>
+
+            <div class="selected-tags">
+              <span class="selected-tag">
+                Озон
+                <span class="selected-tag__close">×</span>
+              </span>
+            </div>
+
+            <div class="company-tags">
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag company-tag--active">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <span class="company-tag">Озон <span>(6)</span></span>
+              <button class="company-tags__more" type="button">⌄</button>
+            </div>
+          </div>
+
+          <div class="tasks__grid">
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+
+            <article class="task-card">
+              <div class="task-card__bookmark">🔖</div>
+              <h3 class="task-card__title">Упрощенный путь</h3>
+              <p class="task-card__text">
+                Реализовать функцию shortenPath(path), которая упрощает абсолютный Unix-путь и возвращает его
+                каноническое представление, обрабатывая ., .. и множественные /.
+              </p>
+              <div class="task-card__bottom">
+                <div class="task-card__meta">
+                  <span class="task-card__difficulty">• Легкая</span>
+                  <span>👜 Т-Банк</span>
+                  <span>◷ 10 мин</span>
+                  <span>TS 🐍</span>
+                </div>
+                <a href="./task.html" class="button button--primary task-card__button">Решить</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a href="./index.html" class="footer__logo">CODE GYM</a>
+            <p class="footer__description">
+              Платформа для подготовки разработчиков к техническим собеседованиям и улучшения алгоритмических навыков.
+            </p>
+          </div>
+
+          <div class="footer__menu">
+            <h3 class="footer__title">Основное</h3>
+            <ul class="footer__list">
+              <li class="footer__item">
+                <a href="./tasks.html" class="footer__link">Задачи</a>
+              </li>
+              <li class="footer__item">
+                <a href="#" class="footer__link">Вопросы с собеседований</a>
+              </li>
+              <li class="footer__item">
+                <a href="./daily-coding.html" class="footer__link">Daily Coding</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <p class="footer__copyright">©2025 CODE GYM. Все права защищены.</p>
+
+          <div class="footer__documents">
+            <a href="#" class="footer__document-link">Политика конфиденциальности</a>
+            <a href="#" class="footer__document-link">Пользовательское соглашение</a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__support-text">Есть вопросы или предложения? Мы всегда готовы помочь!</p>
+          <a href="#" class="button button--support">Обратиться в поддержку</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const filterButtons = document.querySelectorAll('.filter-toggle')
+      const filterPopups = document.querySelectorAll('.filter-popup')
+
+      function closeAllPopups() {
+        filterPopups.forEach(popup => {
+          popup.classList.remove('filter-popup--open')
+        })
+      }
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', event => {
+          event.stopPropagation()
+
+          const target = button.dataset.filter
+          const currentPopup = document.querySelector(`.filter-popup[data-popup="${target}"]`)
+          const isOpen = currentPopup.classList.contains('filter-popup--open')
+
+          closeAllPopups()
+
+          if (!isOpen) {
+            currentPopup.classList.add('filter-popup--open')
+          }
+        })
+      })
+
+      filterPopups.forEach(popup => {
+        popup.addEventListener('click', event => {
+          event.stopPropagation()
+        })
+      })
+
+      document.addEventListener('click', () => {
+        closeAllPopups()
+      })
+    </script>
+  </body>
+</html>
